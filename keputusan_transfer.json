@@ -2,13 +2,13 @@
   "keputusan": [],
   "offset": 273037189,
   "penawaran": {
-    "dibuat": "2026-12-01T11:19:00+00:00",
-    "gw": 13,
-    "kedaluwarsa": "2026-12-01T18:30:00+00:00",
+    "dibuat": "2026-12-02T17:55:33+00:00",
+    "gw": 14,
+    "kedaluwarsa": "2026-12-05T11:00:00+00:00",
     "opsi": [
       {
         "confidence": 90.0,
-        "gain": 30.38,
+        "gain": 31.59,
         "keluar": "Rice",
         "keluar_id": 13,
         "kesiapan": "HIJAU",
@@ -18,7 +18,7 @@
       },
       {
         "confidence": 90.0,
-        "gain": 29.42,
+        "gain": 30.89,
         "keluar": "Rice",
         "keluar_id": 13,
         "kesiapan": "HIJAU",
@@ -28,7 +28,7 @@
       },
       {
         "confidence": 90.0,
-        "gain": 25.44,
+        "gain": 24.74,
         "keluar": "Rice",
         "keluar_id": 13,
         "kesiapan": "HIJAU",
