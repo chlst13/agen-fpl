@@ -2,39 +2,39 @@
   "keputusan": [],
   "offset": 273037189,
   "penawaran": {
-    "dibuat": "2026-12-05T03:56:35+00:00",
-    "gw": 14,
-    "kedaluwarsa": "2026-12-05T11:00:00+00:00",
+    "dibuat": "2026-12-06T03:35:43+00:00",
+    "gw": 15,
+    "kedaluwarsa": "2026-12-12T13:30:00+00:00",
     "opsi": [
       {
         "confidence": 90.0,
-        "gain": 26.18,
-        "keluar": "Giles",
-        "keluar_id": 282,
+        "gain": 22.11,
+        "keluar": "Rice",
+        "keluar_id": 13,
         "kesiapan": "HIJAU",
-        "masuk": "Muharemović",
-        "masuk_id": 334,
-        "xmins": 90.0
+        "masuk": "Wirtz",
+        "masuk_id": 366,
+        "xmins": 88.8
       },
       {
         "confidence": 90.0,
-        "gain": 26.18,
-        "keluar": "Giles",
-        "keluar_id": 282,
+        "gain": 21.5,
+        "keluar": "M.Sangaré",
+        "keluar_id": 565,
         "kesiapan": "HIJAU",
-        "masuk": "Ajer",
-        "masuk_id": 87,
-        "xmins": 90.0
+        "masuk": "Barnes",
+        "masuk_id": 453,
+        "xmins": 89.4
       },
       {
         "confidence": 90.0,
-        "gain": 26.09,
-        "keluar": "Giles",
-        "keluar_id": 282,
+        "gain": 20.07,
+        "keluar": "Mbeumo",
+        "keluar_id": 427,
         "kesiapan": "HIJAU",
-        "masuk": "Silva",
-        "masuk_id": 566,
-        "xmins": 90.0
+        "masuk": "Wirtz",
+        "masuk_id": 366,
+        "xmins": 88.8
       }
     ]
   }
