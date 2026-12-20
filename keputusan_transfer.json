@@ -2,23 +2,13 @@
   "keputusan": [],
   "offset": 273037195,
   "penawaran": {
-    "dibuat": "2026-12-19T01:46:10+00:00",
-    "gw": 16,
-    "kedaluwarsa": "2026-12-19T11:00:00+00:00",
+    "dibuat": "2026-12-20T01:31:36+00:00",
+    "gw": 17,
+    "kedaluwarsa": "2026-12-26T11:00:00+00:00",
     "opsi": [
       {
         "confidence": 90.0,
-        "gain": 24.12,
-        "keluar": "Giles",
-        "keluar_id": 282,
-        "kesiapan": "HIJAU",
-        "masuk": "Ajer",
-        "masuk_id": 87,
-        "xmins": 84.0
-      },
-      {
-        "confidence": 90.0,
-        "gain": 23.77,
+        "gain": 28.01,
         "keluar": "Giles",
         "keluar_id": 282,
         "kesiapan": "HIJAU",
@@ -28,13 +18,23 @@
       },
       {
         "confidence": 90.0,
-        "gain": 23.75,
+        "gain": 27.61,
         "keluar": "Giles",
         "keluar_id": 282,
         "kesiapan": "HIJAU",
-        "masuk": "Bogle",
-        "masuk_id": 330,
-        "xmins": 80.5
+        "masuk": "Silva",
+        "masuk_id": 566,
+        "xmins": 90.0
+      },
+      {
+        "confidence": 90.0,
+        "gain": 27.33,
+        "keluar": "M.Sangaré",
+        "keluar_id": 565,
+        "kesiapan": "HIJAU",
+        "masuk": "Barnes",
+        "masuk_id": 453,
+        "xmins": 90.0
       }
     ]
   }
